@@ -1,0 +1,18 @@
+/* .book-container {
+
+} */
+.bookList {
+  max-width: 8000px;
+  display: flex;
+
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  margin: 0 auto;
+}
+.book {
+  padding: 5px 5px;
+  background-color: brown;
+  width: 200px;
+  height: 200px;
+}
